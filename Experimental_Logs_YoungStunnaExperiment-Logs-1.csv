@@ -1,0 +1,5 @@
+Experiment,Train Accuracy,Validation Accuracy,Train F1,Validation F1,Training Time (min),Hardware,Timestamp
+Exp 1 – DistilBERT,0.82,0.78,0.8,0.76,2hr : 45 mins ,Google Colab T4 GPU,11/19/2025 9:01
+Exp 2 – DistilBERT (Optimized),0.85,0.83,0.84,0.82,1hr : 38 mins,Google Colab T4 GPU,11/20/2025 11:01
+Exp 3 – XLM?R Base,0.89,0.87,0.88,0.86,2hr : 05 mins ,Google Colab T4 GPU,11/20/2025 16:30
+Exp 4 – XLM?R + Tuning,0.92,0.91,0.91,0.9,1hr :  25mins,Google Colab T4 GPU,11/21/2025 1:30
